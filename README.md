@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Rohan!
 
-I'm a passionate Android developer and competitive programmer.
+I'm a passionate Android developer and programmer.
 
 - 🔭 I’m currently working on: a video conferencing app
 - 🌱 I’m currently learning: Spring Boot
