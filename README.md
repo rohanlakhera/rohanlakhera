@@ -18,7 +18,7 @@ Android and Kotlin Multiplatform developer. I'm most interested in the work unde
 
 **[DukanKonnect](https://github.com/Dukan-Konnect/dukan-cmp-client)** — Shared UI is the easy half of Compose Multiplatform. Payments and push notifications aren't, so they sit behind `expect`/`actual` and call each platform's native SDK. I picked MapLibre over Google Maps because it renders the same map on both.
 
-**[LinkLive](https://github.com/rohanlakhera/LinkLive)** — Peer-to-peer video falls apart as a call grows, since everyone uploads to everyone. MediaSoup routes streams through a [server I wrote](https://github.com/rohanlakhera/linklive-server), so each person uploads once.
+**[LinkLive](https://github.com/rohanlakhera/LinkLive)** — Peer-to-peer video falls apart as a call grows, since everyone uploads to everyone. LinkLive routes streams through a MediaSoup server instead, so each person uploads once, and the app handles sign-in, join requests, screen sharing and in-call chat on top.
 
 **[GeoPunch](https://github.com/rohanlakhera/Geopunch)** — Attendance that marks itself when you walk into the geofence.
 
