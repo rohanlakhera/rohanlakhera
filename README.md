@@ -22,13 +22,6 @@ Android and Kotlin Multiplatform developer. I'm most interested in the work unde
 
 **[GeoPunch](https://github.com/rohanlakhera/Geopunch)** — Attendance that marks itself when you walk into the geofence.
 
-<details>
-<summary>More</summary>
-<br>
-
-[Movie Database](https://github.com/rohanlakhera/Movie_Database-App) · [Weather](https://github.com/rohanlakhera/Weather_App) · [Blog KMP](https://github.com/rohanlakhera/blog_kmp) · [Journal](https://github.com/rohanlakhera/Journal)
-</details>
-
 <br>
 
 Kotlin · Compose · Compose Multiplatform · Coroutines · Hilt · Room · Ktor · Retrofit · Spring Boot · Supabase · TensorFlow Lite
