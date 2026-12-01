@@ -26,6 +26,6 @@ Android and Kotlin Multiplatform developer. I'm most interested in the work unde
 
 Kotlin · Compose · Compose Multiplatform · Coroutines · Hilt · Room · Ktor · Retrofit · Spring Boot · Supabase · TensorFlow Lite
 
-**Now:** Interning as an Android developer, while going deeper into system design and the internals of the tools I use every day.
+**Now:** Interning as an Android developer, while going deeper into system design and the internals of the Android Framework I use every day.
 
 [LinkedIn](https://linkedin.com/in/rohanlakhera) · [LeetCode](https://leetcode.com/rohanlakhera) · rohanlakhera023@gmail.com
