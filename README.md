@@ -9,7 +9,7 @@ Android and Kotlin Multiplatform developer. I'm most interested in the work unde
   &nbsp;
   <a href="https://github.com/rohanlakhera/LinkLive"><img src="assets/linklive.png" width="22%" alt="LinkLive" /></a>
   &nbsp;
-  <a href="https://github.com/rohanlakhera/Weather_App"><img src="assets/weather.png" width="22%" alt="Weather" /></a>
+    <a href="https://github.com/rohanlakhera/Geopunch"><img src="assets/geopunch.png" width="22%" alt="GeoPunch" /></a>
 </p>
 
 #### Notes from the projects
