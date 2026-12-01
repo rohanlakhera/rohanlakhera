@@ -20,7 +20,7 @@ Android and Kotlin Multiplatform developer. I'm most interested in the work unde
 
 **[LinkLive](https://github.com/rohanlakhera/LinkLive)** — Peer-to-peer video falls apart as a call grows, since everyone uploads to everyone. LinkLive routes streams through a MediaSoup server instead, so each person uploads once, and the app handles sign-in, join requests, screen sharing and in-call chat on top.
 
-**[GeoPunch](https://github.com/rohanlakhera/Geopunch)** — Attendance that marks itself when you walk into the geofence.
+**[GeoPunch](https://github.com/rohanlakhera/Geopunch)** — Attendance that marks itself: walk into a geofence and you're checked in, walk out and you're checked out. Each account is bound to a single device, so nobody can check in from a friend's phone.
 
 <br>
 
